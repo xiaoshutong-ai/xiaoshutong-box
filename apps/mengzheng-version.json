@@ -5,6 +5,7 @@
   "versionCode": 95,
   "versionName": "2.2.77-gz",
   "apkUrl": "https://github.com/xiaoshutong-ai/xiaoshutong-box/releases/download/mengzheng-v2.2.77-gz/mengzheng-2.2.77-gz.apk",
+  "preferredApkUrl": "https://dl.xiaoshutongai.com/releases/mengzheng/2.2.77-gz/mengzheng-2.2.77-gz.apk",
   "sha256": "28f884a02c671df76b35252bdf43773b0cbe67f2dfe0b7dbad2b6a75bcba992e",
   "sizeBytes": 8303831,
   "publishedAt": "2026-12-09T07:20:43Z",
@@ -14,5 +15,5 @@
   "minVersionCode": 0,
   "iconFile": "icons/mengzheng.png",
   "catalogOrder": 50,
-  "catalogUpdatedAt": "2026-12-09T07:21:26Z"
+  "catalogUpdatedAt": "2026-12-09T08:10:56Z"
 }
